@@ -6,6 +6,24 @@ Welcome to the FATStack wiki!
 
 We start with one branch called **dev** and this is the default. Later we will evolve into something like "[A successful branching model](http://nvie.com/posts/a-successful-git-branching-model/)".
 
+## Dependencies
+
+Since the software is in a very early stage of developement dependencies can change frequently.
+
+### Python >= 3.6
+
+We use 3.6 asyncio syntax.
+
+### Pandas
+
+### Krakenex (to be removed)
+
+We will implement our own API handlers as soon as possible.
+
+### PostgreSQL >= 10
+
+Probably works with earlier versions too, but not tested.
+
 ## Naming and basic architecture
 
 FATStack (F) consits of four modules. For F to work properly they all must be present and connected to each other. The four modules are:
