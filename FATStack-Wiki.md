@@ -16,13 +16,21 @@ We use 3.6 asyncio syntax.
 
 ### Pandas
 
+    $ pip install pandas
+
 ### Krakenex (to be removed)
+
+    $ pip install krakenex
 
 We will implement our own API handlers as soon as possible.
 
 ### PostgreSQL >= 10
 
 Probably works with earlier versions too, but not tested.
+
+### asyncpg
+
+    $ pip install asyncpg
 
 ## Naming and basic architecture
 
